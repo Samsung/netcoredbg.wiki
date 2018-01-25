@@ -1,5 +1,3 @@
-# The Plan
-
 - [ ] Integration with Tizen
 
 - [ ] VS Code protocol support
