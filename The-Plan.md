@@ -1,6 +1,6 @@
 - [ ] Integration with Tizen
 
-- [ ] VS Code protocol support
+- [ ] VS Code protocol support [#1](https://github.com/Samsung/netcoredbg/issues/1)
 
 - [ ] Capture stdout/stderr of launched application
 
