@@ -20,7 +20,7 @@
 
   - [ ] Display custom types
 
-  - [ ] Modify basic values (int, float, string)
+  - [ ] Modify basic values (int, float, string) [issue #5](https://github.com/Samsung/netcoredbg/issues/5)
 
 * Breakpoints
 
@@ -51,6 +51,8 @@
   - [X] Operate along with .NET Core profiler
 
   - [ ] Module attributes (is user code/is optimized module)
+
+  - [ ] Windows support [issue #4](https://github.com/Samsung/netcoredbg/issues/4)
 
 * Mixed mode debug
 
