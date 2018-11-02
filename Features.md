@@ -20,7 +20,7 @@
 
   - [ ] Display custom types
 
-  - [ ] Modify basic values (int, float, string) [issue #5](https://github.com/Samsung/netcoredbg/issues/5)
+  - [x] Modify basic values (int, float, string)
 
 * Breakpoints
 
@@ -32,11 +32,11 @@
 
   - [ ] Exception breakpoint
 
-  - [ ] Conditional breakpoint (depends on *C# expression*)
+  - [x] Conditional breakpoint (depends on *C# expression*)
 
 * Expression
 
-  - [ ] C# expression
+  - [x] C# expression
 
   - [ ] No side effect
 
@@ -48,11 +48,11 @@
 
   - [x] Capture stdout/stderr of launched application
 
-  - [X] Operate along with .NET Core profiler
+  - [x] Operate along with .NET Core profiler
 
   - [ ] Module attributes (is user code/is optimized module)
 
-  - [ ] Windows support [issue #4](https://github.com/Samsung/netcoredbg/issues/4)
+  - [x] Windows support
 
 * Mixed mode debug
 
